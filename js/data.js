@@ -1248,6 +1248,30 @@ window.APPS = [
   },
 
   {
+    slug: "veterinaerarena", ikonBilde: "img/veterinaerarena.svg", navn: "VeterinærArena", merke: "ayno", kategori: "Business",
+    plattform: ["Web", "Android"], ikon: "VA", farge: "#10B981", status: "beta",
+    tagline: "Journal, resept og timebok for dyreklinikken.",
+    kortBeskrivelse: "Komplett journalsystem for veterinærer, med kunde-app for dyreeierne. Prøv demoen gratis.",
+    beskrivelse: "VeterinærArena er et nettbasert journalsystem (EPJ) for veterinærklinikker. Det samler journal med maler og talediktat, resepter med oppslag i FEST, timebok med nettbestilling, faktura med Vipps- og kortbetaling, samtykkeskjema med signatur, etiketter, vektkurver og rapporter på ett sted. Oppdrettere og gårder kan få egne priser, kull og samlefaktura. Dyreeierne får en egen app der de logger inn med kode på SMS, ser dyrene sine, bestiller time, betaler og sender meldinger til klinikken.",
+    funksjoner: [
+      "Journal med maler, diagnoser, epikrise og talediktat",
+      "Resepter med FEST-oppslag",
+      "Timebok med dra-og-slipp og nettbestilling",
+      "Faktura med Vipps og kort, purring og kreditnota",
+      "Samtykkeskjema med signatur, etiketter og rapporter",
+      "Oppdrettere og gårder: kull, kundegrupper og samlefaktura",
+      "Kunde-app for dyreeiere (Android) med innlogging på SMS"
+    ],
+    skjermbilder: [],
+    veiledning: [
+      { tittel: "Prøv demoen", innhold: "Åpne vet.ay.no og trykk «Prøv demo». Du får en kode på SMS og kommer rett inn i en demoklinikk med oppdiktede dyr og kunder. Demoen nullstilles hver natt." },
+      { tittel: "Kunde-appen", innhold: "Dyreeierne logger inn med mobilnummeret sitt og en kode på SMS – ingen passord. De ser dyrene sine, journaler, resepter og fakturaer, og kan bestille time og sende meldinger." },
+      { tittel: "Ta kontakt", innhold: "Kryss av for at en selger kan kontakte deg når du prøver demoen, så hører du fra oss." }
+    ],
+    nedlasting: { googlePlay: "", direkte: "", web: "https://vet.ay.no" },
+  },
+
+  {
     slug: "kunstarena", ikonBilde: "img/kunstarena.svg", navn: "KunstArena", merke: "arena", kategori: "Kreativ",
     plattform: ["Web"], ikon: "KA", farge: "#C026D3", status: "utvikling",
     tagline: "Gjør ord og følelser til abstrakt kunst.",
