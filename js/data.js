@@ -1272,6 +1272,31 @@ window.APPS = [
   },
 
   {
+    slug: "aynoremote", ikonBilde: "img/aynoremote.svg", navn: "Ayno Remote", merke: "ayno", kategori: "Business",
+    plattform: ["Windows", "Web"], ikon: "AR", farge: "#2A9D8F", status: "beta",
+    tagline: "Fjernhjelp der kunden har kontrollen.",
+    kortBeskrivelse: "Se skjermen, styr mus og tastatur og send filer – bare når kunden sier ja. Ingen installasjon.",
+    beskrivelse: "Ayno Remote er fjernhjelp for bedrifter som hjelper kundene sine. Du lager en 6-sifret kode i konsollen, kunden laster ned et lite program og trykker Tillat. Så ser du skjermen, og kan be om å styre mus og tastatur, sende filer, legge tekst i utklippstavla, bytte skjerm, styre administrator-vinduer og ta opp økten. Hvert steg krever et nytt ja fra kunden, en rød ramme viser at noen ser på, og Stopp avslutter alt med en gang. Programmet installeres ikke og lukker seg selv etter økten. Hver økt logges på saken i AFASupport.",
+    funksjoner: [
+      "Engangskode med 6 siffer – ingen installasjon hos kunden",
+      "Se skjermen, styr mus og tastatur (også norsk AltGr)",
+      "Filer begge veier, utklippstavle og valg av skjerm",
+      "Administrator-vinduer og opptak (Pro)",
+      "Rød ramme, Stopp-knapp og eget ja for hvert steg",
+      "Kunder med prisnivå og bruksgrenser per måned",
+      "Konsoll i nettleseren eller som Windows-program med varsler",
+      "Logg på saken i AFASupport"
+    ],
+    skjermbilder: [],
+    veiledning: [
+      { tittel: "Kom i gang", innhold: "Gå til remote.ay.no, se prisene og send en melding i skjemaet. Gratis-nivået lar deg se kundens skjerm med en gang." },
+      { tittel: "Har du fått en kode?", innhold: "Åpne remote.ay.no/start, last ned Ayno Remote og skriv inn koden fra supporten. Trykk Tillat når du blir spurt." },
+      { tittel: "Du har kontrollen", innhold: "Ingenting skjer før du trykker Tillat. Styring, filer, opptak og administrator krever hvert sitt ja. Trykk Stopp når som helst." }
+    ],
+    nedlasting: { googlePlay: "", direkte: "", web: "https://remote.ay.no" },
+  },
+
+  {
     slug: "kunstarena", ikonBilde: "img/kunstarena.svg", navn: "KunstArena", merke: "arena", kategori: "Kreativ",
     plattform: ["Web"], ikon: "KA", farge: "#C026D3", status: "utvikling",
     tagline: "Gjør ord og følelser til abstrakt kunst.",
